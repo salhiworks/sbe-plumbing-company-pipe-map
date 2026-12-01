@@ -1,0 +1,411 @@
+{
+  "about": "The bundled photographs of this starter: real stock photographs from Pexels, under the Pexels licence (not MIT) — see PHOTOS.md. `master` names the original file, kept outside the repository (the collection's git-ignored masters/ folder); `crop` and `retouch` are in the original's pixels. scripts/process-photos.mjs turns each into public/photos/<id>-<width>.avif|webp and src/site/photos.generated.ts. Retouching is non-generative only: a light blur over a small brand mark or printed label.",
+  "photos": [
+    {
+      "id": "hero-pipework",
+      "master": "pexels-6419128.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 6419128,
+        "page": "https://www.pexels.com/photo/plumber-installs-pipe-fittings-6419128/",
+        "photographer": "Anıl Karakaya",
+        "profile": "https://www.pexels.com/@anilkarakaya/"
+      },
+      "crop": {
+        "left": 300,
+        "top": 0,
+        "width": 5333,
+        "height": 4000
+      },
+      "widths": [
+        640,
+        1024,
+        1600,
+        2048
+      ],
+      "alt": "Two hands tightening a brass fitting on chrome pipework under a sink, against foil-faced insulation."
+    },
+    {
+      "id": "service-repairs",
+      "master": "pexels-12040632.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 12040632,
+        "page": "https://www.pexels.com/photo/close-up-shot-of-two-silver-faucets-in-the-sink-12040632/",
+        "photographer": "Mathias Reding",
+        "profile": "https://www.pexels.com/@matreding/"
+      },
+      "crop": {
+        "left": 400,
+        "top": 0,
+        "width": 5547,
+        "height": 4160
+      },
+      "retouch": [
+        {
+          "left": 1420,
+          "top": 800,
+          "width": 460,
+          "height": 460,
+          "blur": 14,
+          "why": "maker’s name printed on the hot tap’s cap"
+        },
+        {
+          "left": 3120,
+          "top": 1380,
+          "width": 500,
+          "height": 500,
+          "blur": 14,
+          "why": "maker’s name printed on the cold tap’s cap"
+        }
+      ],
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "Two chrome crosshead taps above a deep grey sink, against white tiles."
+    },
+    {
+      "id": "service-bathroom",
+      "master": "pexels-5316972.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5316972,
+        "page": "https://www.pexels.com/photo/modern-bathroom-interior-with-ornamental-tiles-at-home-5316972/",
+        "photographer": "Andrea Davis",
+        "profile": "https://www.pexels.com/@andreaedavis/"
+      },
+      "crop": {
+        "left": 400,
+        "top": 0,
+        "width": 5313,
+        "height": 3985
+      },
+      "retouch": [
+        {
+          "left": 4560,
+          "top": 3200,
+          "width": 420,
+          "height": 785,
+          "blur": 16,
+          "why": "printed label on a soap bottle"
+        }
+      ],
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A small bathroom with white metro tiles, a patterned grey wall, a white shower curtain and a basin with a brushed-nickel tap."
+    },
+    {
+      "id": "service-kitchen",
+      "master": "pexels-3847573.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 3847573,
+        "page": "https://www.pexels.com/photo/stainless-steel-faucet-turned-off-3847573/",
+        "photographer": "ready made",
+        "profile": "https://www.pexels.com/@readymade/"
+      },
+      "crop": {
+        "left": 900,
+        "top": 175,
+        "width": 5100,
+        "height": 3825
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A black composite kitchen sink with a stainless steel tap and a small filter tap, against a pale blue wall."
+    },
+    {
+      "id": "service-cylinders",
+      "master": "pexels-7937300.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7937300,
+        "page": "https://www.pexels.com/photo/steel-pipes-with-pressure-gauge-7937300/",
+        "photographer": "Pavel Danilyuk",
+        "profile": "https://www.pexels.com/@pavel-danilyuk/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 5355,
+        "height": 4016
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "Chrome pipework with a temperature gauge, valves and a red circulating pump on a grey wall."
+    },
+    {
+      "id": "service-drains",
+      "master": "pexels-5768318.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5768318,
+        "page": "https://www.pexels.com/photo/stainless-steel-cover-of-drain-in-modern-shower-5768318/",
+        "photographer": "Ksenia Chernaya",
+        "profile": "https://www.pexels.com/@kseniachernaya/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 873,
+        "width": 2536,
+        "height": 1902
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A square stainless steel drain cover set into white floor tiles with dark grout."
+    },
+    {
+      "id": "service-repiping",
+      "master": "pexels-9658236.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 9658236,
+        "page": "https://www.pexels.com/photo/photograph-of-pipes-near-white-tiles-9658236/",
+        "photographer": "Bayram Er",
+        "profile": "https://www.pexels.com/@bayramfuerdieseele/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 900,
+        "width": 2420,
+        "height": 1815
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "Old painted pipes with elbows and joints running down a tiled wall to the floor."
+    },
+    {
+      "id": "about-tools",
+      "master": "pexels-14953886.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 14953886,
+        "page": "https://www.pexels.com/photo/wrench-and-pipes-on-sketch-14953886/",
+        "photographer": "AS Photography",
+        "profile": "https://www.pexels.com/@asphotography/"
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A chrome tap, two braided tap connectors, threaded rods and a spanner lying on a printed floor plan."
+    },
+    {
+      "id": "areas-terrace",
+      "master": "pexels-12375097.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 12375097,
+        "page": "https://www.pexels.com/photo/a-houses-with-glass-windows-on-the-street-under-the-blue-sky-and-white-clouds-12375097/",
+        "photographer": "Boys in Bristol Photography",
+        "profile": "https://www.pexels.com/@lebele/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 980,
+        "width": 2266,
+        "height": 1275
+      },
+      "retouch": [
+        {
+          "left": 280,
+          "top": 1820,
+          "width": 100,
+          "height": 120,
+          "blur": 12,
+          "why": "small street sign on a post"
+        }
+      ],
+      "widths": [
+        640,
+        1024,
+        1600,
+        2048
+      ],
+      "alt": "A row of red-brick and stone Victorian terraced houses with gables, bay windows and white iron balconies above low garden walls."
+    },
+    {
+      "id": "copper-tee",
+      "master": "pexels-3721272.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 3721272,
+        "page": "https://www.pexels.com/photo/copper-pipes-on-black-background-3721272/",
+        "photographer": "Magda Ehlers",
+        "profile": "https://www.pexels.com/@magda-ehlers-pexels/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 245,
+        "width": 2944,
+        "height": 3925
+      },
+      "widths": [
+        480,
+        960,
+        1440
+      ],
+      "alt": "Copper pipes joined by a tee fitting, against a black background."
+    },
+    {
+      "id": "job-walk-in-shower",
+      "master": "pexels-7005268.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7005268,
+        "page": "https://www.pexels.com/photo/interior-of-modern-bathroom-with-glass-shower-cabin-7005268/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A bathroom with a frameless glass shower enclosure, a white towel radiator, a vanity basin and a lit mirror cabinet."
+    },
+    {
+      "id": "job-shower-room",
+      "master": "pexels-6436787.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 6436787,
+        "page": "https://www.pexels.com/photo/interior-of-modern-bathroom-with-shower-cabin-6436787/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 6970,
+        "height": 4903
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A shower room with a curved glass shower enclosure, blue patterned tiles behind a wall-hung toilet and a chrome towel rail."
+    },
+    {
+      "id": "job-black-sink",
+      "master": "pexels-3847553.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 3847553,
+        "page": "https://www.pexels.com/photo/stainless-steel-faucet-3847553/",
+        "photographer": "ready made",
+        "profile": "https://www.pexels.com/@readymade/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 600,
+        "width": 4000,
+        "height": 5333
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A black composite kitchen sink with a stainless steel mixer tap, a small filter tap and a wooden soap dispenser."
+    },
+    {
+      "id": "job-black-sink-wide",
+      "master": "pexels-3847573.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 3847573,
+        "page": "https://www.pexels.com/photo/stainless-steel-faucet-turned-off-3847573/",
+        "photographer": "ready made",
+        "profile": "https://www.pexels.com/@readymade/"
+      },
+      "crop": {
+        "left": 900,
+        "top": 175,
+        "width": 5100,
+        "height": 3825
+      },
+      "widths": [
+        480,
+        960
+      ],
+      "alt": "The same black sink from the side, with its two taps, against a pale blue wall."
+    },
+    {
+      "id": "job-cloakroom",
+      "master": "pexels-7534184.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7534184,
+        "page": "https://www.pexels.com/photo/interior-of-modern-restroom-with-tiled-walls-7534184/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A cloakroom with a wall-hung basin, a round mirror, a band of red tiles and a wall-hung toilet with a chrome flush plate."
+    },
+    {
+      "id": "job-family-bathroom",
+      "master": "pexels-2988865.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 2988865,
+        "page": "https://www.pexels.com/photo/photo-of-a-bathroom-2988865/",
+        "photographer": "Terry Magallanes",
+        "profile": "https://www.pexels.com/@itsterrymag/"
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A white bathroom with a double vanity, black taps and lights, a glass shower with scalloped tiles and a patterned floor."
+    },
+    {
+      "id": "job-shower-riser",
+      "master": "pexels-4194864.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 4194864,
+        "page": "https://www.pexels.com/photo/photo-of-a-shower-head-4194864/",
+        "photographer": "kaboompics",
+        "profile": "https://www.pexels.com/@karola-g/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 700,
+        "width": 4480,
+        "height": 5973
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A chrome shower handset running on a riser rail against white tiles."
+    }
+  ]
+}
