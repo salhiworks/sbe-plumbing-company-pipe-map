@@ -19,7 +19,7 @@ export function PipeMark() {
 }
 
 export function Wordmark({ name }: { name: string }) {
-  return <span className="wordmark">{name}</span>;
+  return <span className={`wordmark${name.length > 14 ? ' is-long' : ''}${/\S{13,}/.test(name) ? ' long-word' : ''}`}>{name}</span>;
 }
 
 function Brand() {
